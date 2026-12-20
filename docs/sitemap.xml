@@ -1,4 +1,5 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
+<<<<<<< Updated upstream
     <loc>https://dausejan.github.io/Wiki/foundations/chapter-1</loc>
     <lastmod>2026-12-20T13:43:59.000Z</lastmod>
   </url><url>
@@ -52,4 +53,59 @@
   </url><url>
     <loc>https://dausejan.github.io/Wiki/tags/</loc>
     <lastmod>2026-12-20T14:14:43.682Z</lastmod>
+=======
+    <loc>https://jannisdause.github.io/wiki/foundations/chapter-1</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/foundations/chapter-2</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/foundations/chapter-4</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/foundations/chapter-5</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/foundations/introduction</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/foundations/notations</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/modern-topics/an-introduction-to-stochastic-sewing</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/modern-topics/branched-rough-paths</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/recent-applications/regularization-by-noise</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/recent-applications/stochastic-filtering</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/recent-applications/the-current-frontier/rough-stochastic-differential-equations/introduction-to-rsdes</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/</loc>
+    <lastmod>2026-12-20T13:43:59.000Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/foundations/</loc>
+    <lastmod>2026-12-20T14:19:17.124Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/modern-topics/</loc>
+    <lastmod>2026-12-20T14:19:17.124Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/recent-applications/</loc>
+    <lastmod>2026-12-20T14:19:17.124Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/recent-applications/the-current-frontier/rough-stochastic-differential-equations/</loc>
+    <lastmod>2026-12-20T14:19:17.124Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/recent-applications/the-current-frontier/</loc>
+    <lastmod>2026-12-20T14:19:17.124Z</lastmod>
+  </url><url>
+    <loc>https://jannisdause.github.io/wiki/tags/</loc>
+    <lastmod>2026-12-20T14:19:17.124Z</lastmod>
+>>>>>>> Stashed changes
   </url></urlset>
