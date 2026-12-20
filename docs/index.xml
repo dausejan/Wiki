@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Quartz 5</title>
+      <link>https://dausejan.github.io/Wiki</link>
+      <description>Last 10 notes on Quartz 5</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Chapter 1</title>
+    <link>https://dausejan.github.io/Wiki/foundations/chapter-1</link>
+    <guid>https://dausejan.github.io/Wiki/foundations/chapter-1</guid>
+    <description><![CDATA[ The space of rough paths Here we recite the first chapter of [@FrizHairer2020] giving explanation of what a rough path is This is just a Test! Theorem 2.4 (Chen’s relation) Let X be a smooth path. ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item><item>
+    <title>Chapter 2</title>
+    <link>https://dausejan.github.io/Wiki/foundations/chapter-2</link>
+    <guid>https://dausejan.github.io/Wiki/foundations/chapter-2</guid>
+    <description><![CDATA[ Brownian motion as a rough path Here we adapt Chapter 3 of Friz.Hairer 2020. ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item><item>
+    <title>Chapter 4</title>
+    <link>https://dausejan.github.io/Wiki/foundations/chapter-4</link>
+    <guid>https://dausejan.github.io/Wiki/foundations/chapter-4</guid>
+    <description><![CDATA[ Integration against rough paths The sewing lemma Here we explain the sewing lemma by Extensions The sewing lemma has a stochastic version taking advantage of stochastic cancelations, similar to the construction of the stochastic integral by Kyoshi Itô; see An Introduction to Stochastic Sewing based ... ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item><item>
+    <title>Chapter 5</title>
+    <link>https://dausejan.github.io/Wiki/foundations/chapter-5</link>
+    <guid>https://dausejan.github.io/Wiki/foundations/chapter-5</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item><item>
+    <title>Introduction</title>
+    <link>https://dausejan.github.io/Wiki/foundations/introduction</link>
+    <guid>https://dausejan.github.io/Wiki/foundations/introduction</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item><item>
+    <title>Notations</title>
+    <link>https://dausejan.github.io/Wiki/foundations/notations</link>
+    <guid>https://dausejan.github.io/Wiki/foundations/notations</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item><item>
+    <title>An Introduction to Stochastic Sewing</title>
+    <link>https://dausejan.github.io/Wiki/modern-topics/an-introduction-to-stochastic-sewing</link>
+    <guid>https://dausejan.github.io/Wiki/modern-topics/an-introduction-to-stochastic-sewing</guid>
+    <description><![CDATA[ written by Khoa Lê Here Khoa or some other expert could write an introduction to stochastic sewing based on [@Le2020] Extensions &amp; Applications Recently in [@frizRoughStochasticDifferential2026] the authors introduced a mixed-moment version of the stochastic; see a more in-depth introduction in ... ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item><item>
+    <title>Branched Rough Paths</title>
+    <link>https://dausejan.github.io/Wiki/modern-topics/branched-rough-paths</link>
+    <guid>https://dausejan.github.io/Wiki/modern-topics/branched-rough-paths</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item><item>
+    <title>Regularization by noise</title>
+    <link>https://dausejan.github.io/Wiki/recent-applications/regularization-by-noise</link>
+    <guid>https://dausejan.github.io/Wiki/recent-applications/regularization-by-noise</guid>
+    <description><![CDATA[ Here Oleg or some other expert could write a chapter on this. Oleg already has lecture notes on this that would however need to be cut a bit. ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item><item>
+    <title>Stochastic filtering</title>
+    <link>https://dausejan.github.io/Wiki/recent-applications/stochastic-filtering</link>
+    <guid>https://dausejan.github.io/Wiki/recent-applications/stochastic-filtering</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sun, 20 Dec 2026 13:43:59 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>

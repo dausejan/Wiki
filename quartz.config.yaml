@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: jannisdause.github.io/wiki
+  baseUrl: dausejan.github.io/Wiki
   ignorePatterns:
     - private
     - templates
